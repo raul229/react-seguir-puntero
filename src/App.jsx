@@ -1,12 +1,10 @@
-import { useEffect } from 'react'
-function App () {
-  useEffect(() => {
-    console.log('usereffec')
-  })
-  return (
+import FollowMouse from "./components/ButtonActivate";
 
-    <h2>Proyecto</h2>
+function App() {
+  return (
+    <FollowMouse />
+
   )
 }
 
-export default App
+export default App;
